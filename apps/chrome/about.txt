@@ -1,1 +1,1 @@
-Chrome in C-OS Alpha0.1: Google Chrome 158 running in the C-OS Linux layer (software rendering, --no-sandbox; needs the C-OS release with the shared-memory page fault fix)
+Chrome in C-OS Alpha0.1: this app does not contain Google Chrome; the first start asks (Yes/No) and downloads Chrome 158 from Google (145 MiB). Software rendering, --no-sandbox; needs the C-OS release with the Yes/No notification and the shared-memory fix
