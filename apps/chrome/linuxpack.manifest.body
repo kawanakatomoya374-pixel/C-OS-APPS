@@ -1,6 +1,6 @@
 COSLP 1
-pack name=chrome title=Chrome_in_C-OS_Alpha0.1 version=0.1 serial=1796202010 chunks=60 files=9205 bytes=653858511 download=201468679 exec=/linux/opt/chrome-cos/ask.c-os icon=chrome-cos.png args=--if-missing,/linux/opt/google/chrome/.cos-version,--then,/bin/Terminal.c-os,/linux/usr/bin/dash,/linux/etc/chrome-launch.sh,--run,/apps/linux/Linux.c-os,/linux/etc/chrome-gui.sh
-chunk file=chrome.p0001.bin size=7065372 sha256=f241ba482b8363c378c091dbe597bc7f24876f8fa12b9dfdc39baddc063ce384 raw=16758348
+pack name=chrome title=Chrome_in_C-OS_Alpha0.1 version=0.1 serial=1796370557 chunks=60 files=9205 bytes=653858954 download=201468845 exec=/linux/opt/chrome-cos/ask.c-os icon=chrome-cos.png args=--if-missing,/linux/opt/google/chrome/.cos-version,--then,/bin/Terminal.c-os,/linux/usr/bin/dash,/linux/etc/chrome-launch.sh,--run,/apps/linux/Linux.c-os,/linux/etc/chrome-gui.sh
+chunk file=chrome.p0001.bin size=7065538 sha256=aeec0f1eeffb4fb801aa1a75a71cf98e126b405df4a84202e75cc21af5f1dde1 raw=16758791
 chunk file=chrome.p0002.bin size=6070277 sha256=8d51ffe032166ea57fed9fa118cdc27776f19279a59bf6a92524b51f3507f19b raw=16525107
 chunk file=chrome.p0003.bin size=4637462 sha256=b1232a3683f9071925142f2388b334ccdcc7bdd40d23d7338a53459194714120 raw=16757382
 chunk file=chrome.p0004.bin size=2742192 sha256=e7cae961fbdcdebabeff230b1edd07d8556e3cacadd3e1cf4755dcbff85dc824 raw=8388671
